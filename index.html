@@ -1,0 +1,6 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Amer Karim Linear System Solver</title>
+<body style="font-family:sans-serif;max-width:560px;margin:2em auto;padding:0 1em"><h1>Amer Karim Linear System Solver</h1>
+<p>كل صف: معاملات المجاهيل ثم الناتج بعد = . مثال: 2 1 = 5</p><textarea id="t" rows="5" cols="40" dir="ltr">2 1 = 5
+1 3 = 10</textarea><br><button onclick="go()">حل</button><pre id="o" dir="ltr"></pre><small>أداة طالب غير رسمية، من إعداد Amer Karim</small>
+<script src="lib.js"></script><script>function go(){try{const A=[],b=[];t.value.trim().split('\n').forEach(l=>{const[p,q]=l.split('=');A.push(p.trim().split(/\s+/).map(Number));b.push(Number(q))});
+if([...A.flat(),...b].some(isNaN))throw new Error('أرقام فقط');o.textContent=solve(A,b).map((v,i)=>'x'+(i+1)+' = '+v.toFixed(6)).join('\n')}catch(e){o.textContent='خطأ: '+e.message}}go()</script></body></html>
