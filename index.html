@@ -102,9 +102,9 @@ function runSolve(){
     var kindWord=r.kind==='unique'?'حل وحيد':(r.kind==='none'?'مفيش حل':'عدد لا نهائي من الحلول');
     var html='<table>'+row('نوع الحل',kindWord)+row('المحدد',f(r.determinant))+'</table>';
     if(r.kind==='unique'){
-      html+='<p class="big">';
-      for(var k=0;k<r.solution.length;k++) html+=NAMES[k]+' = <span class="ltr">'+f(r.solution[k])+'</span>'+(k<r.solution.length-1?' · ':'');
-      html+='</p>';
+      var line='';
+      for(var k=0;k<r.solution.length;k++) line+=NAMES[k]+' = '+f(r.solution[k])+(k<r.solution.length-1?' · ':'');
+      html+='<p class="big"><span class="ltr">'+line+'</span></p>';
     }
     document.getElementById('solveout').innerHTML=html;
     document.getElementById('detout').innerHTML='<table>'+row('نوع الحل',kindWord)+row('المحدد',f(r.determinant))+'</table>';
