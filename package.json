@@ -2,11 +2,9 @@
   "name": "amer-karim-linear-system-solver",
   "version": "1.0.0",
   "private": true,
-  "description": "Gaussian elimination solver for statics and circuit equations, by Amer Karim",
+  "description": "Linear systems by Amer Karim: two or three equations in as many unknowns solved by elimination, with the determinant, whether the answer is unique, none or infinite, the substitution check and the steps written out",
   "type": "commonjs",
-  "scripts": {
-    "test": "node --test"
-  },
+  "scripts": { "test": "node --test" },
   "license": "MIT",
   "author": "Amer Karim"
 }
